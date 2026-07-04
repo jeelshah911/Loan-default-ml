@@ -1,0 +1,106 @@
+{
+  "dataset_rows": 255347,
+  "comparison_results": [
+    {
+      "model_name": "Logistic Regression",
+      "accuracy": 0.689,
+      "roc_auc": 0.76,
+      "average_precision": 0.3347,
+      "recall_class_1": 0.695,
+      "precision_class_1": 0.2266,
+      "f1_class_1": 0.3417,
+      "confusion_matrix": [
+        [
+          31067,
+          14072
+        ],
+        [
+          1809,
+          4122
+        ]
+      ],
+      "training_time_seconds": 1.124
+    },
+    {
+      "model_name": "XGBoost",
+      "accuracy": 0.8866,
+      "roc_auc": 0.7567,
+      "average_precision": 0.3285,
+      "recall_class_1": 0.0614,
+      "precision_class_1": 0.619,
+      "f1_class_1": 0.1117,
+      "confusion_matrix": [
+        [
+          44915,
+          224
+        ],
+        [
+          5567,
+          364
+        ]
+      ],
+      "training_time_seconds": 2.911
+    },
+    {
+      "model_name": "LightGBM",
+      "accuracy": 0.8867,
+      "roc_auc": 0.7565,
+      "average_precision": 0.3299,
+      "recall_class_1": 0.0632,
+      "precision_class_1": 0.6209,
+      "f1_class_1": 0.1148,
+      "confusion_matrix": [
+        [
+          44910,
+          229
+        ],
+        [
+          5556,
+          375
+        ]
+      ],
+      "training_time_seconds": 1.02
+    },
+    {
+      "model_name": "Random Forest",
+      "accuracy": 0.8853,
+      "roc_auc": 0.7393,
+      "average_precision": 0.3015,
+      "recall_class_1": 0.0354,
+      "precision_class_1": 0.6087,
+      "f1_class_1": 0.0669,
+      "confusion_matrix": [
+        [
+          45004,
+          135
+        ],
+        [
+          5721,
+          210
+        ]
+      ],
+      "training_time_seconds": 40.431
+    },
+    {
+      "model_name": "Decision Tree",
+      "accuracy": 0.8153,
+      "roc_auc": 0.5465,
+      "average_precision": 0.1326,
+      "recall_class_1": 0.1964,
+      "precision_class_1": 0.1997,
+      "f1_class_1": 0.1981,
+      "confusion_matrix": [
+        [
+          40471,
+          4668
+        ],
+        [
+          4766,
+          1165
+        ]
+      ],
+      "training_time_seconds": 2.705
+    }
+  ],
+  "selected_model": "Logistic Regression"
+}

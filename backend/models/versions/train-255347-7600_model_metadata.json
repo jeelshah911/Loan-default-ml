@@ -1,0 +1,176 @@
+{
+  "model_type": "Logistic Regression",
+  "trained_on_rows": 255347,
+  "selected_model": "Logistic Regression",
+  "metrics": {
+    "accuracy": 0.689,
+    "roc_auc": 0.76,
+    "average_precision": 0.3347,
+    "recall_class_1": 0.695,
+    "precision_class_1": 0.2266,
+    "f1_class_1": 0.3417
+  },
+  "comparison_results": [
+    {
+      "model_name": "Logistic Regression",
+      "accuracy": 0.689,
+      "roc_auc": 0.76,
+      "average_precision": 0.3347,
+      "recall_class_1": 0.695,
+      "precision_class_1": 0.2266,
+      "f1_class_1": 0.3417,
+      "confusion_matrix": [
+        [
+          31067,
+          14072
+        ],
+        [
+          1809,
+          4122
+        ]
+      ],
+      "training_time_seconds": 1.124
+    },
+    {
+      "model_name": "XGBoost",
+      "accuracy": 0.8866,
+      "roc_auc": 0.7567,
+      "average_precision": 0.3285,
+      "recall_class_1": 0.0614,
+      "precision_class_1": 0.619,
+      "f1_class_1": 0.1117,
+      "confusion_matrix": [
+        [
+          44915,
+          224
+        ],
+        [
+          5567,
+          364
+        ]
+      ],
+      "training_time_seconds": 2.911
+    },
+    {
+      "model_name": "LightGBM",
+      "accuracy": 0.8867,
+      "roc_auc": 0.7565,
+      "average_precision": 0.3299,
+      "recall_class_1": 0.0632,
+      "precision_class_1": 0.6209,
+      "f1_class_1": 0.1148,
+      "confusion_matrix": [
+        [
+          44910,
+          229
+        ],
+        [
+          5556,
+          375
+        ]
+      ],
+      "training_time_seconds": 1.02
+    },
+    {
+      "model_name": "Random Forest",
+      "accuracy": 0.8853,
+      "roc_auc": 0.7393,
+      "average_precision": 0.3015,
+      "recall_class_1": 0.0354,
+      "precision_class_1": 0.6087,
+      "f1_class_1": 0.0669,
+      "confusion_matrix": [
+        [
+          45004,
+          135
+        ],
+        [
+          5721,
+          210
+        ]
+      ],
+      "training_time_seconds": 40.431
+    },
+    {
+      "model_name": "Decision Tree",
+      "accuracy": 0.8153,
+      "roc_auc": 0.5465,
+      "average_precision": 0.1326,
+      "recall_class_1": 0.1964,
+      "precision_class_1": 0.1997,
+      "f1_class_1": 0.1981,
+      "confusion_matrix": [
+        [
+          40471,
+          4668
+        ],
+        [
+          4766,
+          1165
+        ]
+      ],
+      "training_time_seconds": 2.705
+    }
+  ],
+  "feature_names": [
+    "Age",
+    "Income",
+    "LoanAmount",
+    "CreditScore",
+    "InterestRate",
+    "MonthsEmployed",
+    "LoanToIncomeRatio",
+    "AgeAtLoanTermEnd",
+    "IncomeStability",
+    "Education_High School",
+    "Education_Master's",
+    "Education_PhD",
+    "EmploymentType_Part-time",
+    "EmploymentType_Self-employed",
+    "EmploymentType_Unemployed",
+    "MaritalStatus_Married",
+    "MaritalStatus_Single",
+    "HasMortgage_Yes",
+    "HasDependents_Yes",
+    "HasCoSigner_Yes",
+    "LoanPurpose_Business",
+    "LoanPurpose_Education",
+    "LoanPurpose_Home",
+    "LoanPurpose_Other",
+    "CreditScoreBin_Fair",
+    "CreditScoreBin_Good",
+    "CreditScoreBin_Poor"
+  ],
+  "coefficients": [
+    -0.58979570184122,
+    0.023080904539413218,
+    0.004332654263942405,
+    -0.13051669099608088,
+    0.4666921314834239,
+    -0.3346602640679846,
+    0.4708935273573473,
+    -0.001251728247861337,
+    -0.008103758307761236,
+    0.07778226647317722,
+    -0.1375715666855652,
+    -0.17914849821047082,
+    0.27104956047779166,
+    0.2541859917851545,
+    0.43528133051438317,
+    -0.2016896462054095,
+    -0.04817088532776419,
+    -0.16163873054056324,
+    -0.25619550395357277,
+    -0.2628644372191455,
+    0.0692629142374984,
+    -0.0034689401147682455,
+    -0.18674727110420042,
+    -0.0069435143260585825,
+    -0.0023670531888209815,
+    -0.061372981915381424,
+    -0.02761295931593305
+  ],
+  "intercept": -0.06395797494602516,
+  "version": "train-255347-7600",
+  "saved_at": "2026-07-04T09:43:07.164194+00:00"
+}

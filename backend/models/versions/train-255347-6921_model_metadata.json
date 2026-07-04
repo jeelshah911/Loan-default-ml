@@ -1,0 +1,83 @@
+{
+  "model_type": "LogisticRegression",
+  "trained_on_rows": 255347,
+  "metrics": {
+    "accuracy": 0.6508,
+    "roc_auc": 0.6922,
+    "average_precision": 0.2386,
+    "recall_class_1": 0.6208,
+    "precision_class_1": 0.1833,
+    "f1_class_1": 0.283
+  },
+  "confusion_matrix": [
+    [
+      29714,
+      15686
+    ],
+    [
+      2150,
+      3520
+    ]
+  ],
+  "feature_names": [
+    "Age",
+    "Income",
+    "LoanAmount",
+    "CreditScore",
+    "InterestRate",
+    "MonthsEmployed",
+    "LoanToIncomeRatio",
+    "AgeAtLoanTermEnd",
+    "IncomeStability",
+    "Education_High School",
+    "Education_Master's",
+    "Education_PhD",
+    "EmploymentType_Part-time",
+    "EmploymentType_Self-employed",
+    "EmploymentType_Unemployed",
+    "MaritalStatus_Married",
+    "MaritalStatus_Single",
+    "HasMortgage_Yes",
+    "HasDependents_Yes",
+    "HasCoSigner_Yes",
+    "LoanPurpose_Business",
+    "LoanPurpose_Education",
+    "LoanPurpose_Home",
+    "LoanPurpose_Other",
+    "CreditScoreBin_Fair",
+    "CreditScoreBin_Good",
+    "CreditScoreBin_Poor"
+  ],
+  "coefficients": [
+    -0.17952636791821794,
+    -0.03158230660747482,
+    0.04479898027231257,
+    -0.20382244941884964,
+    0.2650949875777003,
+    -0.07247134553724005,
+    0.3084787767505995,
+    -0.06487699199595966,
+    -0.009409352042965854,
+    -0.009554924566133147,
+    -0.017338196488933207,
+    -0.007324497435667712,
+    -0.027796691474657343,
+    0.00169622498077161,
+    0.8620703684961911,
+    -0.018453158245443777,
+    -0.031612023957349,
+    -0.017557730693493038,
+    0.039180597231589724,
+    -0.3016420206282199,
+    0.009096963315625688,
+    -0.023069147044648585,
+    -0.022097274962158537,
+    0.0015005686722135052,
+    0.007208016293799844,
+    0.004904746409415892,
+    -0.005028602184176558
+  ],
+  "intercept": -0.12302233016811541,
+  "version": "train-255347-6921",
+  "saved_at": "2026-07-04T08:13:10.761454+00:00"
+}

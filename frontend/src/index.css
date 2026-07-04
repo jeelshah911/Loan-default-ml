@@ -1,0 +1,85 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap");
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+  Design tokens -- "The Ledger": a fintech risk-analysis tool styled like an
+  analog bank ledger/instrument panel rather than a generic SaaS dashboard.
+
+  Ink       #0B1220  -- near-black navy, primary dark surface
+  Paper     #F5F4EF  -- warm ledger paper, primary light surface
+  Ledger    #1F6F54  -- deep emerald green, primary accent (trust/finance)
+  Brass     #B8862E  -- muted gold, secondary accent / medium risk
+  Brick     #B23A2E  -- muted brick red, high risk
+  Ink-mute  #5B6472  -- muted slate for secondary text
+*/
+@theme {
+  --font-display: "Fraunces", ui-serif, Georgia, serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --color-ink: #0b1220;
+  --color-ink-soft: #131c2e;
+  --color-ink-mute: #5b6472;
+  --color-paper: #f5f4ef;
+  --color-paper-dim: #ebe9e1;
+  --color-ledger: #1f6f54;
+  --color-ledger-soft: #2a8a68;
+  --color-brass: #b8862e;
+  --color-brick: #b23a2e;
+  --color-line: #d8d5c9;
+  --color-line-dark: #24314a;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+}
+
+.dark body {
+  background-color: var(--color-ink);
+  color: var(--color-paper);
+}
+
+/* Ledger-paper ruled background used behind hero/panels */
+.bg-ledger-rules {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent,
+    transparent 27px,
+    var(--color-line) 28px
+  );
+}
+.dark .bg-ledger-rules {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent,
+    transparent 27px,
+    var(--color-line-dark) 28px
+  );
+}
+
+.font-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Respect reduced-motion preference */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+::selection {
+  background: var(--color-ledger);
+  color: var(--color-paper);
+}

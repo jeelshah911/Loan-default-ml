@@ -1,0 +1,7 @@
+{
+  "version": "train-255347-7600",
+  "model_path": "/home/jeelshah/Loan-default-ml/backend/models/loan_model.pkl",
+  "metadata_path": "/home/jeelshah/Loan-default-ml/backend/models/model_metadata.json",
+  "versioned_model_path": "/home/jeelshah/Loan-default-ml/backend/models/versions/train-255347-7600_loan_model.pkl",
+  "versioned_metadata_path": "/home/jeelshah/Loan-default-ml/backend/models/versions/train-255347-7600_model_metadata.json"
+}
